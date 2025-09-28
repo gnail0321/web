@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h2>เพิ่มอาหาร</h2>
+        <form action="addNewFoodServlet">
+            ชื่อ: <input type="text" name="FoodName"><br/>
+            ประเภท: <select name="foodType" id="FoodType">
+                <option value="ต้ม">ต้ม</option>
+                <option value="ผัด">ผัด</option>
+                <option value="แกง">แกง</option>
+                <option value="ทอง">ทอง</option>
+                <option value="ยํา">ยํา</option>
+            </select><br/>
+            สารอาหาร:<br/>
+            <input type="checkbox" id="nutrient" name="nutrient" value="โปรตีน">โปรตีน<br/>
+            <input type="checkbox" id="nutrient" name="nutrient" value="ไขมัน">ไขมัน<br/>
+            <input type="checkbox" id="nutrient" name="nutrient" value="คาร์โบไฮเดรต">คาร์โบไฮเดรต<br/>
+            <input type="checkbox" id="nutrient" name="nutrient" value="วิตามิน">วิตามิน<br/>
+            รสเผ็ด:<br/>
+            <input type="radio" id="hotLevel1" name="hotLevel" value="ไม่เผ็ด">
+            <label for="hotLevel1">ไม่เผ็ด</label><br>
+            <input type="radio" id="hotLevel2" name="hotLevel" value="เผ็ดน้อย">
+            <label for="hotLevel2">เผ็ดน้อย</label><br>
+            <input type="radio" id="hotLevel3" name="hotLevel" value="เผ็ดมาก">
+            <label for="hotLevel3">เผ็ดมาก</label><br>
+            ราคา:
+            <input type="text" name="foodPrice"><br>
+            <input type="submit" value="เพิ่ม"><br>
+        </form>
+    </body>
+</html>
